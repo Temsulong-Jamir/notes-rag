@@ -1,0 +1,4 @@
+Pointers in C store the memory address of another variable.
+Using &x gives the memory address of variable x.
+Dereferencing a pointer with *ptr accesses or updates the value stored at that address.
+Arrays often decay into pointers to their first element, while sizeof(arr) returns the total memory size of the array in bytes.
